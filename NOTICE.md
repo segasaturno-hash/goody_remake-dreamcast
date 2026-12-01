@@ -23,8 +23,9 @@ published in BennuGD2), the patched game script, and the tools and scripts we wr
 in Releases are built from this data, so they are ready to play.
 
 **Licence:** only the code we wrote (the tools in `goody-dc/tools`, the build scripts and the
-Dreamcast patches) is under the MIT licence (see `LICENSE`). The game's graphics, music, sound and
-script remain the property of their authors and are not covered by that licence.
+Dreamcast patches) is under our free non-commercial licence (see `LICENSE`): free to use, change and
+share, but not for sale. The game's graphics, music, sound and script remain the property of their
+authors and are not covered by that licence.
 
 If you hold rights to any of this and want something changed or removed, please open an issue and
 we will do it straight away.
@@ -50,8 +51,9 @@ tal como está en BennuGD2), el guion del juego con los parches y las herramient
 hemos escrito. Los GDI y CDI de Releases salen de estos datos: están listos para jugar.
 
 **Licencia:** solo el código que hemos escrito (las herramientas de `goody-dc/tools`, los scripts de
-montaje y los parches para Dreamcast) va con licencia MIT (ver `LICENSE`). Los gráficos, la música,
-los efectos y el guion del juego siguen siendo de sus autores y esa licencia no los cubre.
+montaje y los parches para Dreamcast) va con nuestra licencia gratuita no comercial (ver `LICENSE`):
+libre de usar, modificar y compartir, pero no se vende. Los gráficos, la música, los efectos y el
+guion del juego siguen siendo de sus autores y esa licencia no los cubre.
 
 Si tienes derechos sobre algo de esto y quieres que se cambie o se retire, abre una *issue* y lo
 haremos en seguida.

@@ -174,8 +174,9 @@ The GDI runs in Flycast. It has not been tested on real Dreamcast hardware yet.
   programming assistant.
 
 A non-commercial fan project, made as a hobby, with no connection to Opera Soft, Coptron Games or SEGA. It
-is free and must not be sold. The game's graphics, music and sound belong to their authors; only the code we
-wrote is MIT ([LICENSE](LICENSE)). Full details in [NOTICE.md](NOTICE.md).
+is free and must not be sold. The game's graphics, music and sound belong to their authors; the code we
+wrote is under a free non-commercial licence: use, change and share it, but never sell it
+([LICENSE](LICENSE)). Full details in [NOTICE.md](NOTICE.md).
 
 ---
 
@@ -346,6 +347,6 @@ El GDI funciona en Flycast. Falta probarlo en una Dreamcast real.
   como asistente de programación.
 
 Proyecto de aficionados, hecho por hobby y sin ánimo de lucro, sin relación con Opera Soft, Coptron Games ni
-SEGA. Es gratuito y no se puede vender. Los gráficos, la música y los efectos son de sus autores; solo el
-código que hemos escrito va con licencia MIT ([LICENSE](LICENSE)). Todos los detalles en
-[NOTICE.md](NOTICE.md).
+SEGA. Es gratuito y no se puede vender. Los gráficos, la música y los efectos son de sus autores; el
+código que hemos escrito va con una licencia gratuita no comercial: úsalo, modifícalo y compártelo, pero
+nunca lo vendas ([LICENSE](LICENSE)). Todos los detalles en [NOTICE.md](NOTICE.md).
